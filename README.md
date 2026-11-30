@@ -32,6 +32,13 @@
         <b>𝕯ɪsᴄᴏʀᴅ</b>
       </a>
     </td>
+    <td align="center">
+      <a href="https://levi4th.atabook.org/">
+        <img src="./attabookpic.png" width="120" alt="Atabook">
+        <br>
+        <b>𝕬ᴛᴀʙᴏᴏᴋ</b>
+      </a>
+    </td>
   </tr>
 </table>
 
