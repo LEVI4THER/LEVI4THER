@@ -1,7 +1,7 @@
 ##
 
 <p align="center">
-  ▭ ▬⎯⎯⎯⎯⎯⎯⎯  II ⎯⎯⎯⎯⎯⎯⎯▬ ▭
+  ▭ ▬⎯⎯⎯⎯⎯⎯⎯ II ⎯⎯⎯⎯⎯⎯⎯▬ ▭
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
   <br>
   𝙸 𝚕𝚒𝚔𝚎 𝚝𝚑𝚎 𝚌𝚑𝚒𝚗𝚎𝚜𝚎 𝚜𝚝𝚢𝚕𝚎 𝚙𝚘𝚗𝚒𝚎𝚜 𝚊𝚗𝚍 𝚒𝚖 𝚝𝚛𝚢𝚗𝚊 𝚝𝚘 𝚖𝚊𝚔𝚎 𝚒𝚝
   <br> <br>
-  I dont mind if u come over me n be friends :)<i>(𝚌𝚞𝚣 𝚒 𝚋𝚊𝚍 𝚊𝚝 𝚜𝚘𝚌𝚒𝚊𝚕𝚒𝚣𝚒𝚗𝚐 n boring- 𝚌𝚘𝚞𝚐𝚑)</i>
+  I dont mind if u come over me n be friends :) <i>(cuz im bad at socializing n boring- 𝚌𝚘𝚞𝚐𝚑)</i>
 </p>
 
 <br>
@@ -57,5 +57,5 @@
 
 <p align="center">
   <br> <br>
-  ▭ ▬⎯⎯⎯⎯⎯⎯⎯  II ⎯⎯⎯⎯⎯⎯⎯▬ ▭
+  ▭ ▬⎯⎯⎯⎯⎯⎯⎯ II ⎯⎯⎯⎯⎯⎯⎯▬ ▭
 </p>
