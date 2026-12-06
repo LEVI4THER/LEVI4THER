@@ -2,10 +2,7 @@
 
 <p align="center">
   ▭ ▬⎯⎯⎯⎯⎯⎯⎯ II ⎯⎯⎯⎯⎯⎯⎯▬ ▭
-  <br> <br>
 </p>
-
-<h2 align="center">𝖂𝐄𝐋𝐂𝐎𝐌𝐄  𝕬𝐁𝐎𝐀𝐑𝐃</h2>
 
 <p align="center">
   <img src="./main-banner.png" width="90%" alt="Main Illustration">
@@ -42,7 +39,7 @@
 </p>
 
 <pre align="center">
-  <i>" Thank you for the visit! "</i>
+  <i>" Thanks for dropin' anchor at me deck! "</i>
 </pre>
 
 <p align="center">
