@@ -11,7 +11,7 @@
   <img src="./main-banner.png" width="90%" alt="Main Illustration">
 </p>
 
-<h2 align="center">𝐅𝐈𝐍𝐃 𝐌𝐄 𝐄𝐋𝐒𝐄𝐖𝐇𝐄𝐑𝐄</h2>
+<h2 align="center">𝕭𝐄'𝐎𝐋𝐃 𝕸𝐄 𝕿𝐑𝐄𝐀𝐒𝐔𝐑𝐄𝐒</h2>
 
 <table align="center">
   <tr>
